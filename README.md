@@ -26,3 +26,9 @@ This checks the generated theme and its WCAG AA contrast, runs the Kit design an
 - Use `app/projects-view.tsx`, `app/projects-table.tsx`, and `app/project-sheet.tsx` as examples for listing and editing your own data.
 - For Codex, Claude Code, or Cursor, start with [the versioned agent guide](AGENTS.md). It includes a copyable table-and-drawer prompt.
 - To upgrade the Kit, read the installed package's `CHANGELOG.md`, run `pnpm add -E @revido/kit@<version>`, regenerate the theme, and run `pnpm check`. Commit the lockfile with dependency changes.
+
+## Resources
+
+- [Revido Kit docs and builder](https://kit.revido.co)
+- [Revido Kit source repository](https://github.com/Revido-LLC/revido-kit)
+- Built by [Revido](https://revido.co)
